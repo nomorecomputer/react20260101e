@@ -8,7 +8,7 @@ function App() {
   const [count, setCount] = useState(0);
   useEffect(() => {
     async function getData() {
-      const result = axios.get("https://randomuser.me/api/", { baseUrl: "" });
+      const result = axios.get("https://randomuser.me/api/", { baseURL: "" });
       console.dir(result);
     }
     getData();
